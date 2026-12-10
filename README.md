@@ -39,7 +39,7 @@ cp .env.example .env
 # Edit .env — fill in DATABASE_URL and JWT_SECRET
 npx prisma migrate dev --name init
 npx prisma db seed
-npm run dev          # starts on port 5000
+npm run dev          # starts on port 5000(locally)
 ```
 
 ### Frontend
@@ -73,6 +73,8 @@ This includes:
 - **Frontend**: React 18 + Vite + Tailwind CSS 3 + Recharts + Zustand + React Router 6
 - **Backend**: Node.js + Express + Prisma ORM + PostgreSQL + JWT + Zod + bcrypt
 - **Design**: Plus Jakarta Sans + DM Sans fonts, CSS custom properties design system
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/aditi-o/yashri_clinic?utm_source=readme&utm_medium=badge)
 
 ## RBAC
 | Role         | Can Register | Created By | Capabilities |
